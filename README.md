@@ -11,7 +11,7 @@
 <tr>
 <td width="72"><a href="https://boreumdal.app/dawncorner/"><img src="https://boreumdal.app/img/dawncorner.webp" width="64" alt="새벽 코너"></a></td>
 <td><b>새벽 코너 · Dawn Corner</b><br>새벽 네 시 반, 부두에서 일을 마친 한결이 7년째 비워 둔 선수 등록서에 이름을 씁니다. 상대의 훅을 피하고 어퍼컷으로 반격하는 싱글 플레이 복싱 RPG예요. 아마추어부터 세계 타이틀전까지 24개 대회에 도전하고, 경기에서 져도 훈련으로 키운 능력치는 남아요.<br>
-<a href="https://boreumdal.app/dawncorner/">게임 소개</a> · <a href="https://boreumdal.app/dawncorner/trailer-ko.mp4">트레일러</a></td>
+<a href="https://apps.apple.com/app/id6847868050">App Store</a> · <a href="https://boreumdal.app/dawncorner/">게임 소개</a> · <a href="https://boreumdal.app/dawncorner/trailer-ko.mp4">트레일러</a></td>
 </tr>
 <tr>
 <td width="72"><img src="https://boreumdal.app/img/keeperwanted.webp?v=132f57c2" width="64" alt=""></td>
