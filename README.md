@@ -9,6 +9,11 @@
 
 <table>
 <tr>
+<td width="72"><a href="https://mergemonster.boreumdal.app/"><img src="https://boreumdal.app/img/mergemonster.webp?v=d130e936" width="64" alt="합쳐라 몬스터"></a></td>
+<td><b>합쳐라 몬스터 · Merge Monster</b> <sup>출시 준비 중</sup><br>병에 몬스터를 떨어뜨리세요. 같은 몬스터끼리 닿으면 합쳐져 한 단계 진화하고, 합칠 때마다 위에 있는 보스에게 공격이 날아가요. 한 판은 1~2분, 작은 슬라임을 드래곤까지 키우며 8개 지역의 보스를 쓰러뜨리는 머지 퍼즐이에요. 8개 언어.<br>
+<a href="https://mergemonster.boreumdal.app/">소개</a> · <a href="https://boreumdal.app/media/mergemonster-trailer.mp4">트레일러</a> · App Store · Google Play 준비 중</td>
+</tr>
+<tr>
 <td width="72"><a href="https://boreumdal.app/dawncorner/"><img src="https://boreumdal.app/img/dawncorner.webp" width="64" alt="새벽 코너"></a></td>
 <td><b>새벽 코너 · Dawn Corner</b><br>새벽 네 시 반, 부두에서 일을 마친 한결이 7년째 비워 둔 선수 등록서에 이름을 씁니다. 상대의 훅을 피하고 어퍼컷으로 반격하는 싱글 플레이 복싱 RPG예요. 아마추어부터 세계 타이틀전까지 24개 대회에 도전하고, 경기에서 져도 훈련으로 키운 능력치는 남아요.<br>
 <a href="https://apps.apple.com/app/id6847868050">App Store</a> · <a href="https://boreumdal.app/dawncorner/">게임 소개</a> · <a href="https://boreumdal.app/dawncorner/trailer-ko.mp4">트레일러</a></td>
