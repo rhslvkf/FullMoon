@@ -10,8 +10,8 @@
 <table>
 <tr>
 <td width="72"><a href="https://mergemonster.boreumdal.app/"><img src="https://boreumdal.app/img/mergemonster.webp?v=d130e936" width="64" alt="합쳐라 몬스터"></a></td>
-<td><b>합쳐라 몬스터 · Merge Monster</b> <sup>출시 준비 중</sup><br>병에 몬스터를 떨어뜨리세요. 같은 몬스터끼리 닿으면 합쳐져 한 단계 진화하고, 합칠 때마다 위에 있는 보스에게 공격이 날아가요. 한 판은 1~2분, 작은 슬라임을 드래곤까지 키우며 8개 지역의 보스를 쓰러뜨리는 머지 퍼즐이에요. 8개 언어.<br>
-<a href="https://mergemonster.boreumdal.app/">소개</a> · <a href="https://boreumdal.app/media/mergemonster-trailer.mp4">트레일러</a> · App Store · Google Play 준비 중</td>
+<td><b>합쳐라 몬스터 · Merge Monster</b> <sup>NEW</sup><br>병에 몬스터를 떨어뜨리세요. 같은 몬스터끼리 닿으면 합쳐져 한 단계 진화하고, 합칠 때마다 위에 있는 보스에게 공격이 날아가요. 한 판은 1~2분, 작은 슬라임을 드래곤까지 키우며 8개 지역의 보스를 쓰러뜨리는 머지 퍼즐이에요. 8개 언어.<br>
+<a href="https://apps.apple.com/app/id6849820137">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.fullmoon.mergemonster">Google Play</a> · <a href="https://mergemonster.boreumdal.app/">소개</a> · <a href="https://boreumdal.app/media/mergemonster-trailer-2.mp4">트레일러</a></td>
 </tr>
 <tr>
 <td width="72"><a href="https://boreumdal.app/dawncorner/"><img src="https://boreumdal.app/img/dawncorner.webp" width="64" alt="새벽 코너"></a></td>
